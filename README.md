@@ -62,3 +62,9 @@ CI runner:
 ## License
 
 The port follows ZeroClaw's dual MIT / Apache-2.0 license.
+
+## Upstream
+
+Submitted to the FreeBSD ports tree: **[bug #295837](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=295837)** —
+`poudriere testport` clean on 15.0-RELEASE amd64 (47 ports built, 0 failed).
+Maintainer: jperlow@gmail.com.
